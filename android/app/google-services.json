@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "380087796221",
+    "project_id": "trackzy-599bb",
+    "storage_bucket": "trackzy-599bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:380087796221:android:b281a153119957bdce1994",
+        "android_client_info": {
+          "package_name": "com.example.calapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2_-w4W6NVuB4atQoNP8VGUvJOh752L4U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
